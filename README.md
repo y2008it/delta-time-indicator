@@ -84,9 +84,9 @@ This project is developed as an educational prototype using manually entered tim
 
 This is an educational racing analytics prototype. It currently uses manually entered timing values and does not connect to live Formula 1 telemetry or official live timing feeds.
 
-## 👩‍💻 Author
+## 
 
-**[Your Name]**
+**[Yogalakshmi]**
 
 Python | Data Analysis | Programming
 
